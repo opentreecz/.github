@@ -26,6 +26,7 @@
 
 | Repository | Description | Language |
 |------------|-------------|----------|
+| [mcp-vyos](https://github.com/opentreecz/mcp-vyos) | Full-featured MCP server to configure and operate VyOS routers over the HTTPS API (+ optional SSH): firewall, NAT, routing, VPN, interfaces, services, and full config-tree access. | - |
 | [limessh](https://github.com/opentreecz/limessh) | LimeSSH mobile SSH client fork, and successor of JuiceSSH. | Python |
 | [openrepo-sync](https://github.com/opentreecz/openrepo-sync) | Sync packages in openrepo. | Rust |
 | [k3s](https://github.com/opentreecz/k3s) | Installation procedure for K3s on bare metal servers. | HTML |
