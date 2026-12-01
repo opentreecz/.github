@@ -77,11 +77,13 @@
 We are an open-source community based in the Czech Republic, working on
 infrastructure, automation, and developer tooling. Our projects span:
 
-- **Kubernetes & Helm** -- K3s bare-metal clusters, Helm charts, GitOps workflows
-- **Package Management** -- OpenRepo for managing deb, rpm, and generic package repositories
-- **Networking** -- IPv6 testing tools, OpenWrt configurations, mail reverse proxies
-- **Developer Tools** -- Terminal emulators (Ghostty, Kitty, Alacritty), IoT relay control
-- **Gaming & Media** -- Minecraft server Helm charts, PlayStation remote play
+- **Kubernetes & Helm** -- K3s bare-metal clusters, Helm chart repositories, GitOps workflows
+- **Package Management** -- OpenRepo and OpenRepo Sync for deb, rpm, and generic package repositories
+- **Networking & Mail** -- OpenWrt configurations, IPv6 testing tools, MeshCore CLI, mail reverse proxies, and mail server tooling
+- **AI & MCP Servers** -- MCP servers for Calibre, ABRA Flexi, and VyOS, plus AI agent toolkits and automation projects
+- **Developer Tools** -- Terminal emulators (Ghostty, Kitty, Alacritty), VSCodium, the OpenCode agent, and mobile SSH clients
+- **IoT & Hardware** -- Raspberry Pi GPIO relay control and Linux tooling for Jabra devices
+- **Gaming & Media** -- Minecraft server Helm charts, PlayStation remote play, and media download tools
 
 ## Getting Involved
 
