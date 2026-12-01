@@ -26,6 +26,9 @@
 
 | Repository | Description | Language |
 |------------|-------------|----------|
+| [mcp-n8n](https://github.com/opentreecz/mcp-n8n) | The MCP Server for N8n server. | TypeScript |
+| [mcp-homeassistant](https://github.com/opentreecz/mcp-homeassistant) | The MCP server for HomeAssistant Server HAOS | Python |
+| [mcp-opnsense](https://github.com/opentreecz/mcp-opnsense) | Developed MCP Server for opnsense router os | Python |
 | [mcp-vyos](https://github.com/opentreecz/mcp-vyos) | Full-featured MCP server to configure and operate VyOS routers over the HTTPS API (+ optional SSH): firewall, NAT, routing, VPN, interfaces, services, and full config-tree access. | - |
 | [limessh](https://github.com/opentreecz/limessh) | LimeSSH mobile SSH client fork, and successor of JuiceSSH. | Python |
 | [openrepo-sync](https://github.com/opentreecz/openrepo-sync) | Sync packages in openrepo. | Rust |
