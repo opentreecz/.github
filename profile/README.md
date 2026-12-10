@@ -26,6 +26,7 @@
 
 | Repository | Description | Language |
 |------------|-------------|----------|
+| [mcp-linkedin](https://github.com/opentreecz/mcp-linkedin) | This is a brand new git repository for MCP server for Claude, Claude Code and Opencode programs to access the linkedin profile and provide all functionality to control the profile and edit all required entries. I expect you provide a basic initial tree;  | Python |
 | [limessh](https://github.com/opentreecz/limessh) | LimeSSH mobile SSH client fork, and successor of JuiceSSH. | Smali |
 | [mcp-vyos](https://github.com/opentreecz/mcp-vyos) | Full-featured MCP server to configure and operate VyOS routers over the HTTPS API (+ optional SSH): firewall, NAT, routing, VPN, interfaces, services, and full config-tree access. | Python |
 | [mcp-n8n](https://github.com/opentreecz/mcp-n8n) | The MCP Server for N8n server. | TypeScript |
