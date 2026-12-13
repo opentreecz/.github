@@ -26,6 +26,7 @@
 
 | Repository | Description | Language |
 |------------|-------------|----------|
+| [trackmania-ghost-ai](https://github.com/opentreecz/trackmania-ghost-ai) | An autonomous AI agent engineered to conquer Trackmania circuits. Leveraging reinforcement learning, real-time telemetry, and computer vision, this project trains a neural network to master optimal racing lines, precise airbrakes, and high-speed drift control to compete with top ghost replays and consistently hunt down Author Medals. | PowerShell |
 | [mcp-linkedin](https://github.com/opentreecz/mcp-linkedin) | This is a brand new git repository for MCP server for Claude, Claude Code and Opencode programs to access the linkedin profile and provide all functionality to control the profile and edit all required entries. I expect you provide a basic initial tree;  | Python |
 | [limessh](https://github.com/opentreecz/limessh) | LimeSSH mobile SSH client fork, and successor of JuiceSSH. | Smali |
 | [mcp-vyos](https://github.com/opentreecz/mcp-vyos) | Full-featured MCP server to configure and operate VyOS routers over the HTTPS API (+ optional SSH): firewall, NAT, routing, VPN, interfaces, services, and full config-tree access. | Python |
@@ -34,7 +35,6 @@
 | [mcp-opnsense](https://github.com/opentreecz/mcp-opnsense) | Developed MCP Server for opnsense router os | Python |
 | [openrepo-sync](https://github.com/opentreecz/openrepo-sync) | Sync packages in openrepo. | Rust |
 | [k3s](https://github.com/opentreecz/k3s) | Installation procedure for K3s on bare metal servers. | HTML |
-| [trackmania-ghost-ai](https://github.com/opentreecz/trackmania-ghost-ai) | An autonomous AI agent engineered to conquer Trackmania circuits. Leveraging reinforcement learning, real-time telemetry, and computer vision, this project trains a neural network to master optimal racing lines, precise airbrakes, and high-speed drift control to compete with top ghost replays and consistently hunt down Author Medals. | Python |
 | [flexibee-mcp](https://github.com/opentreecz/flexibee-mcp) | MCP for ABRA Flexi (formerly FlexiBee), targeting self-hosted Flexi servers and Claude Desktop, Claude Code, and OpenCode, with portable Agent Skills. | Go |
 | [calibre-mcp](https://github.com/opentreecz/calibre-mcp) | Calibre MCP server for Claude | Python |
 | [helm](https://github.com/opentreecz/helm) | Kubernetes Helm Chart repository | Go Template |
