@@ -26,7 +26,7 @@
 
 | Repository | Description | Language |
 |------------|-------------|----------|
-| [trackmania-ghost-ai](https://github.com/opentreecz/trackmania-ghost-ai) | An autonomous AI agent engineered to conquer Trackmania circuits. Leveraging reinforcement learning, real-time telemetry, and computer vision, this project trains a neural network to master optimal racing lines, precise airbrakes, and high-speed drift control to compete with top ghost replays and consistently hunt down Author Medals. | PowerShell |
+| [trackmania-ghost-ai](https://github.com/opentreecz/trackmania-ghost-ai) | An autonomous AI agent engineered to conquer Trackmania circuits. Leveraging reinforcement learning, real-time telemetry, and computer vision, this project trains a neural network to master optimal racing lines, precise airbrakes, and high-speed drift control to compete with top ghost replays and consistently hunt down Author Medals. | Python |
 | [mcp-linkedin](https://github.com/opentreecz/mcp-linkedin) | This is a brand new git repository for MCP server for Claude, Claude Code and Opencode programs to access the linkedin profile and provide all functionality to control the profile and edit all required entries. I expect you provide a basic initial tree;  | Python |
 | [limessh](https://github.com/opentreecz/limessh) | LimeSSH mobile SSH client fork, and successor of JuiceSSH. | Smali |
 | [mcp-vyos](https://github.com/opentreecz/mcp-vyos) | Full-featured MCP server to configure and operate VyOS routers over the HTTPS API (+ optional SSH): firewall, NAT, routing, VPN, interfaces, services, and full config-tree access. | Python |
